@@ -177,3 +177,36 @@
     @apply bg-background text-foreground;
   }
 }
+
+
+/* Keep the Substack article cards readable before and after their embeds load. */
+.substack-article {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.substack-post-embed {
+  min-height: 150px;
+  color: #244b3a;
+  overflow-wrap: anywhere;
+}
+
+.substack-post-embed p:first-child {
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.substack-post-embed p:nth-child(2) {
+  margin-bottom: 1rem;
+  color: #5b665f;
+  line-height: 1.65;
+}
+
+.substack-post-embed a {
+  color: #245d43;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

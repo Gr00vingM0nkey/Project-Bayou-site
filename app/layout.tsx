@@ -24,9 +24,10 @@ const anton = Anton({
 })
 
 export const metadata: Metadata = {
-  title: 'Project Bayou — Restoring Our Urban Waterways',
+  title: 'Project Bayou | Student-Made Water-Pollution Awareness Project',
   description:
-    'Project Bayou is a community-led environmental initiative restoring, protecting, and reconnecting people with the bayous that run through our city.',
+    'Project Bayou is a student-made water-pollution awareness project focused on education, community outreach, and research.',
+  authors: [{ name: 'Project Bayou students' }],
   generator: 'v0.app',
   icons: {
     icon: [

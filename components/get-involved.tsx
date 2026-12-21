@@ -1,4 +1,3 @@
-import { ArrowUpRight } from 'lucide-react'
 import { ShareButton } from "@/components/share-button"
 
 export function GetInvolved() {
@@ -19,16 +18,13 @@ export function GetInvolved() {
             Know the bayou. Share its story.
           </h2>
           <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-white/85 md:text-xl">
-          Project Bayou is dedicated to protecting and restoring our urban waterways. The bayou is a living part of our city — a corridor for wildlife, water, and community. The more people understand it, the stronger the case for protecting it. Explore what makes the bayou worth saving, and help carry its story to your neighbors, friends, and community.
+          Project Bayou is a youth-led water-pollution awareness project. Follow the team’s work, read its articles, and share its updates with people in your community.
           </p>
-          <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-            <a
-              href="#what-we-do"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-leaf px-8 py-4 font-semibold text-bayou-deep transition-transform hover:-translate-y-0.5"
-            >
-              
-              <ShareButton />
-            </a>
+          <div className="mt-10 flex flex-wrap gap-4">
+            <a href="https://www.instagram.com/project_bayou/" target="_blank" rel="noreferrer" className="inline-flex items-center rounded-full bg-leaf px-7 py-4 font-semibold text-bayou-deep transition-transform hover:-translate-y-0.5">Follow on Instagram</a>
+            <a href="https://projectbayou.substack.com" target="_blank" rel="noreferrer" className="inline-flex items-center rounded-full border border-white/60 px-7 py-4 font-semibold text-white transition-colors hover:bg-white/10">Read the articles</a>
+            <a href="mailto:projectbayou2026@gmail.com" className="inline-flex items-center rounded-full border border-white/60 px-7 py-4 font-semibold text-white transition-colors hover:bg-white/10">Email the team</a>
+            <ShareButton />
           </div>
         </div>
       </div>
@@ -51,9 +47,9 @@ export function SiteFooter() {
             <a href="#the-bayou" className="text-white/70 transition-colors hover:text-white">
               The Bayou
             </a>
-            <a href="#impact" className="text-white/70 transition-colors hover:text-white">
-              Impact
-            </a>
+            <a href="#team" className="text-white/70 transition-colors hover:text-white">Team</a>
+            <a href="#impact" className="text-white/70 transition-colors hover:text-white">Outreach</a>
+            <a href="#articles" className="text-white/70 transition-colors hover:text-white">Articles</a>
             <a href="#spread-awareness" className="text-white/70 transition-colors hover:text-white">
               Spread Awareness
             </a>
@@ -61,7 +57,12 @@ export function SiteFooter() {
         </div>
         <div className="flex flex-col justify-between gap-4 pt-8 text-sm text-white/50 md:flex-row">
           <p>&copy; {new Date().getFullYear()} Project Bayou. A community environmental initiative.</p>
-          <p>Restoring our urban waterways, one bank at a time.</p>
+          <div className="flex flex-wrap gap-5">
+            <a href="https://github.com/Gr00vingM0nkey/Project-Bayou-site" target="_blank" rel="noreferrer" className="hover:text-white">GitHub</a>
+            <a href="https://www.instagram.com/project_bayou/" target="_blank" rel="noreferrer" className="hover:text-white">Instagram</a>
+            <a href="https://projectbayou.substack.com" target="_blank" rel="noreferrer" className="hover:text-white">Substack</a>
+            <a href="mailto:projectbayou2026@gmail.com" className="hover:text-white">Email</a>
+          </div>
         </div>
       </div>
     </footer>

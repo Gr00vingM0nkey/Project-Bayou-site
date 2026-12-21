@@ -6,8 +6,9 @@ import { Menu, X } from 'lucide-react'
 const links = [
   { label: 'What We Do', href: '#what-we-do' },
   { label: 'The Bayou', href: '#the-bayou' },
-  { label: 'Impact', href: '#impact' },
-  { label: 'Spread Awareness', href: '#spread-awareness' },
+  { label: 'Team', href: '#team' },
+  { label: 'Outreach', href: '#impact' },
+  { label: 'Articles', href: '#articles' },
 ]
 
 export function SiteNav() {
@@ -42,11 +43,25 @@ export function SiteNav() {
       >
         <a
           href="#top"
-          className={`font-display text-lg font-extrabold tracking-tight transition-colors ${
-            scrolled || open ? 'text-foreground' : 'text-white'
-          }`}
+          aria-label="Project Bayou — back to top"
+          className="flex shrink-0 items-center gap-2 md:gap-2.5"
         >
-          Project Bayou
+          <img
+            src="/images/bayou-emblem-transparent.png"
+            alt=""
+            aria-hidden="true"
+            className={`h-8 w-auto transition-[filter] duration-300 md:h-10 ${
+              scrolled || open ? '' : 'brightness-0 invert'
+            }`}
+          />
+          <img
+            src="/images/bayou-wordmark-transparent.png"
+            alt=""
+            aria-hidden="true"
+            className={`h-9 w-auto transition-[filter] duration-300 md:h-11 ${
+              scrolled || open ? '' : 'brightness-0 invert'
+            }`}
+          />
         </a>
 
         <ul
@@ -66,6 +81,15 @@ export function SiteNav() {
           ))}
         </ul>
 
+        <a
+          href="#spread-awareness"
+          className={`mr-4 hidden rounded-full px-5 py-2.5 text-sm font-semibold transition-colors md:inline-flex ${
+            scrolled ? 'bg-bayou-deep text-white hover:bg-bayou' : 'bg-white text-bayou-deep hover:bg-white/90'
+          }`}
+        >
+          Get Involved
+        </a>
+
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
@@ -79,7 +103,7 @@ export function SiteNav() {
 
       {open && (
         <div className="md:hidden">
-          <ul className="flex flex-col gap-1 px-5 pb-8 pt-2">
+          <ul className="flex flex-col gap-1 px-5 pb-4 pt-2">
             {links.map((link) => (
               <li key={link.href}>
                 <a
@@ -92,6 +116,15 @@ export function SiteNav() {
               </li>
             ))}
           </ul>
+          <div className="px-5 pb-8">
+            <a
+              href="#spread-awareness"
+              onClick={() => setOpen(false)}
+              className="inline-flex w-full justify-center rounded-full bg-bayou-deep px-5 py-3 font-semibold text-white"
+            >
+              Get Involved
+            </a>
+          </div>
         </div>
       )}
     </header>
